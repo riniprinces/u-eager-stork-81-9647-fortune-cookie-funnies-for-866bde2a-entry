@@ -1,0 +1,1 @@
+A junior engineer will ask why this code exists, and you will have no answer, only a git blame.
